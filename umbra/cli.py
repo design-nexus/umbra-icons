@@ -27,7 +27,7 @@ CONFIG = Path(os.environ.get("XDG_CONFIG_HOME", HOME / ".config"))
 ICONS = DATA / "icons"
 GSCHEMA = "org.gnome.desktop.interface"
 # Icon themes that draw the folder icons `folders` sets (folder-games, folder-dropbox…).
-FOLDER_THEMES = ("Umbra", "Vellum")
+FOLDER_THEMES = ("Umbra", "Vellum", "Signal", "Lattice", "Lens", "Bracket", "Duo")
 
 
 @dataclass(frozen=True)
